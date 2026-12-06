@@ -28,7 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
-		<datafaker.version>2.7.0</datafaker.version>
+		<datafaker.version>3.0.0</datafaker.version>
 		<springdoc.version>3.1.1</springdoc.version>
 		<archunit.version>1.5.1</archunit.version>
 		<spring-javaformat.version>0.0.48</spring-javaformat.version>
