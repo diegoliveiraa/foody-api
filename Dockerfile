@@ -20,7 +20,7 @@ RUN jdeps --ignore-missing-deps --multi-release 21 --print-module-deps -q --recu
       --output /javaruntime \
  && find /javaruntime -name '*.so' -exec strip -p --strip-unneeded {} +
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN addgroup -S foody && adduser -S -G foody foody
 ENV JAVA_HOME=/opt/java
 ENV PATH="${JAVA_HOME}/bin:${PATH}"
